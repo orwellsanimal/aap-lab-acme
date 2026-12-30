@@ -1,0 +1,19 @@
+{
+  "id": "did:web:acme.aap-lab.jodywhitlow.com:users:alice",
+  "verificationMethod": [
+    {
+      "id": "did:web:acme.aap-lab.jodywhitlow.com:users:alice#key-1",
+      "type": "JsonWebKey",
+      "controller": "did:web:acme.aap-lab.jodywhitlow.com:users:alice",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "bN8V9bdruqi36wK5qESReWZgPox7z9nTbP5kXTO75A8",
+        "y": "RHpaGS4jFHOT1zQtcysue106P_yRZgEEGf_9jxpd3Mk"
+      }
+    }
+  ],
+  "assertionMethod": [
+    "did:web:acme.aap-lab.jodywhitlow.com:users:alice#key-1"
+  ]
+}

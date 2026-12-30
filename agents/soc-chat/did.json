@@ -1,0 +1,19 @@
+{
+  "id": "did:web:acme.aap-lab.jodywhitlow.com:agents:soc-chat",
+  "verificationMethod": [
+    {
+      "id": "did:web:acme.aap-lab.jodywhitlow.com:agents:soc-chat#key-1",
+      "type": "JsonWebKey",
+      "controller": "did:web:acme.aap-lab.jodywhitlow.com:agents:soc-chat",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "XhsvG97_K0AtOXCpH26zrEIdmBmIV0DAMH3ZOmUhp8Y",
+        "y": "DxPsACODNjeKHh6XFGl_duDog9gj3mAs0OI4A44NEQw"
+      }
+    }
+  ],
+  "assertionMethod": [
+    "did:web:acme.aap-lab.jodywhitlow.com:agents:soc-chat#key-1"
+  ]
+}
